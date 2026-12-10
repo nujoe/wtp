@@ -1,6 +1,6 @@
-**2026-12-10 — GitHub 최초 푸시 준비**
+**2026-12-10 — GitHub 최초 푸시 완료**
 
-프로젝트 전용 Git 저장소와 origin https://github.com/nujoe/wtp.git 연결. 코드·문서·기존 포트폴리오 에셋을 커밋 대상으로 준비했다. .venv, instance(DB·세션 키), 환경변수, private-backups, output 및 연락처·타 강사 콘텐츠 검토가 필요한 assets/iyohouse-2026-12-10은 제외하며 로컬 원본은 보존한다. 원격 업로드 결과는 후속 기록으로 확인한다. HTML/CSS 및 앱 동작 변경 없음.
+프로젝트 전용 Git 저장소와 origin https://github.com/nujoe/wtp.git 연결. 코드·문서·기존 포트폴리오 에셋을 커밋 대상으로 준비했다. .venv, instance(DB·세션 키), 환경변수, private-backups, output 및 연락처·타 강사 콘텐츠 검토가 필요한 assets/iyohouse-2026-12-10은 제외하며 로컬 원본은 보존한다. 253개 파일 약 524MiB의 초기 커밋 760f3dc를 origin/main으로 푸시했다. 로컬 브랜치는 codex/initial-backend이며 origin/main을 추적한다. 백엔드 테스트 12개 통과. 이후 푸시는 `git push origin HEAD:main`을 사용한다. 초기 자료의 공백/CRLF 경고는 원본 보존을 위해 수정하지 않았다. HTML/CSS 및 앱 동작 변경 없음.
 
 **현재 상태 — 2026-11-25**
 

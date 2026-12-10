@@ -1,0 +1,36 @@
+{
+  "repository": "https://github.com/googlefonts/gulim",
+  "commit": "012723a8d5b6a6dc920330f26d165422c3014fd6",
+  "files": [
+    {
+      "source": "fonts/ttf/hinted/gulimche-Regular.ttf",
+      "filename": "gulimche-Regular.ttf",
+      "bytes": 4711304,
+      "sha256": "5abd30413d5bd85c7caa93961598a8cd9429c75bbefa014c9017866cc698d6ea",
+      "git_blob_sha1": "d2468ff5fff060f504df2a72a3448ab7cb17e619"
+    },
+    {
+      "source": "OFL.txt",
+      "filename": "OFL.txt",
+      "bytes": 4487,
+      "sha256": "59fc225e9c23417ad83070289cd77814937c72fe7c65e72aaff13e5114957988",
+      "git_blob_sha1": "2fe5aa9b23c9abbf8e8a6f490c87d024dcb5fefc"
+    },
+    {
+      "source": "AUTHORS.txt",
+      "filename": "AUTHORS.txt",
+      "bytes": 261,
+      "sha256": "25a075bfac35553bb7d9e8f6de0a3ba9ef20379b5d072e18dc4e4ef0d77da0cb",
+      "git_blob_sha1": "03ca3000e2b26855b678fe89d46de2b87ed82299"
+    }
+  ],
+  "generated_files": [
+    {
+      "filename": "gulimche-Regular.woff2",
+      "derived_from": "gulimche-Regular.ttf",
+      "method": "fontTools WOFF2 compression; no glyph subsetting",
+      "bytes": 1894316,
+      "sha256": "0e16f0abb45a5e1546cb588232086e00c9aeb2065e97dbafd6735e6e2bd635f6"
+    }
+  ]
+}

@@ -1,0 +1,1688 @@
+{
+  "created_date": "2026-11-16",
+  "source_root": "/Users/eojun/Desktop/큐브 포트폴리오",
+  "purpose": "새 WTP 포트폴리오 콘텐츠용 에셋 정리. 기존 사이트의 디자인/인터랙션을 이전하는 작업이 아님.",
+  "copied_count": 143,
+  "copied_bytes": 441945714,
+  "files": [
+    {
+      "source": "images/10tree.png",
+      "destination": "assets/tree/10tree.png",
+      "classification_basis": "파일명 또는 tree.html 참조",
+      "bytes": 4917371,
+      "sha256": "54ded9001b9995ab8f98eaaf0250c901e3fcb7ef912dc0a42d9c1a0a35c4dae3",
+      "width_px": 2464,
+      "height_px": 1528,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/10trees2.png",
+      "destination": "assets/tree/10trees2.png",
+      "classification_basis": "파일명 또는 tree.html 참조",
+      "bytes": 6226084,
+      "sha256": "9ce8e80e0cde1094ba1a165c0a3bd08f88ce3dd78744e2571ab149fa3068daaf",
+      "width_px": 3508,
+      "height_px": 2480,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/absence reveal a5 photo book.png",
+      "destination": "assets/object/absence reveal a5 photo book.png",
+      "classification_basis": "파일명과 object.html의 커피숍/안경원 작업 설명",
+      "bytes": 83749,
+      "sha256": "fe2cf06df745a5669c3bcd6b33da23de3b4bdcc7e3dd2fe9e1584046482917da",
+      "width_px": 420,
+      "height_px": 595,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/absence reveal pages/absence reveal a5 photo book.png",
+      "destination": "assets/object/pages/absence reveal a5 photo book.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 83749,
+      "sha256": "fe2cf06df745a5669c3bcd6b33da23de3b4bdcc7e3dd2fe9e1584046482917da",
+      "width_px": 420,
+      "height_px": 595,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/absence reveal pages/absence reveal a5 photo book10.png",
+      "destination": "assets/object/pages/absence reveal a5 photo book10.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 2040,
+      "sha256": "dceff2fcd9dc4290dc2a5ddde40cdbdf083130d0e71c525215501ffdea21c2e4",
+      "width_px": 420,
+      "height_px": 595,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/absence reveal pages/absence reveal a5 photo book2.png",
+      "destination": "assets/object/pages/absence reveal a5 photo book2.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 435001,
+      "sha256": "2f062b974f01c984be3a05443d3ec5a52169e3208fbedb0ceefeb002de2c4502",
+      "width_px": 839,
+      "height_px": 595,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/absence reveal pages/absence reveal a5 photo book3.png",
+      "destination": "assets/object/pages/absence reveal a5 photo book3.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 610966,
+      "sha256": "3c4a62510707945c168e8085c61646eb6f9a4ea7fd6771614381da5e08b87bc7",
+      "width_px": 839,
+      "height_px": 595,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/absence reveal pages/absence reveal a5 photo book4.png",
+      "destination": "assets/object/pages/absence reveal a5 photo book4.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 287690,
+      "sha256": "277b0703fc7b6daf8087dc101bd81b84c216257604f30a5cc13e6316ef7edf24",
+      "width_px": 839,
+      "height_px": 595,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/absence reveal pages/absence reveal a5 photo book5.png",
+      "destination": "assets/object/pages/absence reveal a5 photo book5.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 300640,
+      "sha256": "8b542e3a86b9221dd2be154a6e4c61a064382e4b9640b9f0466c1901f71618e3",
+      "width_px": 839,
+      "height_px": 595,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/absence reveal pages/absence reveal a5 photo book6.png",
+      "destination": "assets/object/pages/absence reveal a5 photo book6.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 494932,
+      "sha256": "300a3ba161e1c8df2688d5abba2d8f0b6f95a7da16ebb98a1f65b4607e994c91",
+      "width_px": 839,
+      "height_px": 595,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/absence reveal pages/absence reveal a5 photo book7.png",
+      "destination": "assets/object/pages/absence reveal a5 photo book7.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 277052,
+      "sha256": "8d2fac67b6ef86237eaf37da28a93c1fbd7a73d2c9dd0bff6e325e0ef5352cad",
+      "width_px": 839,
+      "height_px": 595,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/absence reveal pages/absence reveal a5 photo book8.png",
+      "destination": "assets/object/pages/absence reveal a5 photo book8.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 729734,
+      "sha256": "7f75acfbb0a5146516d087c910932e40201d85462782e9905f82d27ff02160a3",
+      "width_px": 839,
+      "height_px": 595,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/absence reveal pages/absence reveal a5 photo book9.png",
+      "destination": "assets/object/pages/absence reveal a5 photo book9.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 300005,
+      "sha256": "a4116ef8e21a9e1965ecf94d74fced43cedfa14ce4893a260b23afa6e5712e62",
+      "width_px": 839,
+      "height_px": 595,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/absencebook/photobook1.png",
+      "destination": "assets/object/book/photobook1.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 2854159,
+      "sha256": "225aec02670dd0aeab53f5f76d2b59feccb3be679f602883bb9fd42df652c6c2",
+      "width_px": 3508,
+      "height_px": 2480,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/absencebook/photobook1_grey.png",
+      "destination": "assets/object/book/photobook1_grey.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 2832103,
+      "sha256": "5ccdc2f7fddb1e7619d0b4a3a4c8d2a74319df8cefba5a2f7db489511e21ff5f",
+      "width_px": 3508,
+      "height_px": 2480,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/absencebook/photobook1_grey.webp",
+      "destination": "assets/object/book/photobook1_grey.webp",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 160966,
+      "sha256": "8f6c6ac2c3689e4fecbd7933eb1c007c53f4811d72803c60feeca56d7cc0e5dd",
+      "width_px": 3508,
+      "height_px": 2480,
+      "frames": 1,
+      "detected_image_format": "WEBP"
+    },
+    {
+      "source": "images/absencebook/photobook2.png",
+      "destination": "assets/object/book/photobook2.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 3465765,
+      "sha256": "9006c252a97cb99ab2e61f99b0df00873532cdbe3aa54da1d7d087db9d2cdaa6",
+      "width_px": 3508,
+      "height_px": 2480,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/absencebook/photobook2_grey.png",
+      "destination": "assets/object/book/photobook2_grey.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 3467711,
+      "sha256": "6d337c8abf59f8c4ddc66f49dcfefda6612e421444d0c33103ff5a4f4e008cdc",
+      "width_px": 3508,
+      "height_px": 2480,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/absencebook/photobook2_grey.webp",
+      "destination": "assets/object/book/photobook2_grey.webp",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 148922,
+      "sha256": "c8fccc3f454d8b2d8b76d564eb02a29df27524d7503a8da91d337fae7c9ac6ba",
+      "width_px": 3508,
+      "height_px": 2480,
+      "frames": 1,
+      "detected_image_format": "WEBP"
+    },
+    {
+      "source": "images/absencebook/photobook3.png",
+      "destination": "assets/object/book/photobook3.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 2135221,
+      "sha256": "df361b2f766354e92deabc8caa69873097e12db8e9c66340a8a38d384980cb83",
+      "width_px": 3508,
+      "height_px": 2480,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/absencebook/photobook3_grey.png",
+      "destination": "assets/object/book/photobook3_grey.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 2136203,
+      "sha256": "d0cda53688441183589a848631d3e3267e55f4b9ef165ed059c14dbb56642185",
+      "width_px": 3508,
+      "height_px": 2480,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/absencebook/photobook3_grey.webp",
+      "destination": "assets/object/book/photobook3_grey.webp",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 154636,
+      "sha256": "cacafdc8790ec3469d78d5e2311794ba7c8fa8c3b013fac20b579af5975550b9",
+      "width_px": 3508,
+      "height_px": 2480,
+      "frames": 1,
+      "detected_image_format": "WEBP"
+    },
+    {
+      "source": "images/absencebook/photobook4.png",
+      "destination": "assets/object/book/photobook4.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 1752175,
+      "sha256": "aa1afe1599ec7483851c8f7406f09c52a3988b5ba7e0ffa1691f956664352fbc",
+      "width_px": 3508,
+      "height_px": 2480,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/absencebook/photobook4_gery.png",
+      "destination": "assets/object/book/photobook4_gery.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 1753894,
+      "sha256": "d77e364a3240c9e4222abc56b583b2b72c32dc2c9c98d7692090c5f400a4529d",
+      "width_px": 3508,
+      "height_px": 2480,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/absencebook/photobook4_gery.webp",
+      "destination": "assets/object/book/photobook4_gery.webp",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 90836,
+      "sha256": "4445938671b91ff8d9ef39606cde0e33268900aad8ee999504cbf0088e11af60",
+      "width_px": 3508,
+      "height_px": 2480,
+      "frames": 1,
+      "detected_image_format": "WEBP"
+    },
+    {
+      "source": "images/absencebook/photobook5.png",
+      "destination": "assets/object/book/photobook5.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 2787871,
+      "sha256": "7b97fa22d739d1c302cc8709a468f8772fd93db8dfd4d588840fd2cf6fec7979",
+      "width_px": 3508,
+      "height_px": 2480,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/absencebook/photobook5_grey.png",
+      "destination": "assets/object/book/photobook5_grey.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 2791109,
+      "sha256": "1a3b06351d850fdadb6f4ade1bde505a54863bd1b1efd3cf471c7dfe0e543db8",
+      "width_px": 3508,
+      "height_px": 2480,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/absencebook/photobook5_grey.webp",
+      "destination": "assets/object/book/photobook5_grey.webp",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 126186,
+      "sha256": "d6c57e6b2098cecf95e02f061a142fbfbad39b1191ee33fddf3ba7c9b3a9b0f8",
+      "width_px": 3508,
+      "height_px": 2480,
+      "frames": 1,
+      "detected_image_format": "WEBP"
+    },
+    {
+      "source": "images/absencebook/photobook6.png",
+      "destination": "assets/object/book/photobook6.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 2117993,
+      "sha256": "9a34614f34242cbe57a1570eba15e0a1971d6b8bb675fb638a30d6e38caeb22d",
+      "width_px": 3508,
+      "height_px": 2480,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/absencebook/photobook6_grey.png",
+      "destination": "assets/object/book/photobook6_grey.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 2119826,
+      "sha256": "9f907d2ba4cff02239f2547001932b28f2e236dde36bda98c8a525849d9f07c6",
+      "width_px": 3508,
+      "height_px": 2480,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/absencebook/photobook6_grey.webp",
+      "destination": "assets/object/book/photobook6_grey.webp",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 153318,
+      "sha256": "111207b52f2e831a1a54317fc42d1d69f548dd005c44d66100f78f5330640479",
+      "width_px": 3508,
+      "height_px": 2480,
+      "frames": 1,
+      "detected_image_format": "WEBP"
+    },
+    {
+      "source": "images/absencebook/photobook7.png",
+      "destination": "assets/object/book/photobook7.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 4188490,
+      "sha256": "f81a065f474b9481d5162b3c6fb7adfbdd0173fb5d11c576b6a888f432805def",
+      "width_px": 3508,
+      "height_px": 2480,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/absencebook/photobook7_grey.png",
+      "destination": "assets/object/book/photobook7_grey.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 4192344,
+      "sha256": "68b367cc6d873fbc2db5a6e508a044e32d77c8d03ca255e4cd5e5f97ee263b29",
+      "width_px": 3508,
+      "height_px": 2480,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/absencebook/photobook7_grey.webp",
+      "destination": "assets/object/book/photobook7_grey.webp",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 177700,
+      "sha256": "4bb02b8c322a4fe260e1543569e4f095f01c76cb0a4c2cae0613244ca5974729",
+      "width_px": 3508,
+      "height_px": 2480,
+      "frames": 1,
+      "detected_image_format": "WEBP"
+    },
+    {
+      "source": "images/absencebook/photobook8.png",
+      "destination": "assets/object/book/photobook8.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 2139195,
+      "sha256": "fda6b43a06d5f2d294fbb5046cec104d924f92d9f2168210cb17652a26046171",
+      "width_px": 3508,
+      "height_px": 2480,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/absencebook/photobook8_grey.png",
+      "destination": "assets/object/book/photobook8_grey.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 2140963,
+      "sha256": "2296e970c14c9649caac68f581883210146a309f249ef96d7d76bc89b0046a08",
+      "width_px": 3508,
+      "height_px": 2480,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/absencebook/photobook8_grey.webp",
+      "destination": "assets/object/book/photobook8_grey.webp",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 138828,
+      "sha256": "e1beda44b657477b46b9aa0dd82068ba53fc72806c7705fa68e90a5f3ff86be7",
+      "width_px": 3508,
+      "height_px": 2480,
+      "frames": 1,
+      "detected_image_format": "WEBP"
+    },
+    {
+      "source": "images/absencebook/photobookcover.png",
+      "destination": "assets/object/book/photobookcover.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 611256,
+      "sha256": "b0740baefa265a0a6a9d45b55252671af266e3348c59f9b6d2c18c9c9fdfe08b",
+      "width_px": 3508,
+      "height_px": 2480,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/absencebook/photobookcover_grey.png",
+      "destination": "assets/object/book/photobookcover_grey.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 612872,
+      "sha256": "0af7e632c312ed21ef26c004d96e251e38b67588c089e35ccd8fa1ea61e119c7",
+      "width_px": 3508,
+      "height_px": 2480,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/absencebook/photobookcover_grey.webp",
+      "destination": "assets/object/book/photobookcover_grey.webp",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 50790,
+      "sha256": "3633d73b4fc73dbf817e2141695986dbbba5ca7db996a135afc03c1b25315618",
+      "width_px": 3508,
+      "height_px": 2480,
+      "frames": 1,
+      "detected_image_format": "WEBP"
+    },
+    {
+      "source": "images/blue.png",
+      "destination": "assets/shared/cube-textures/blue.png",
+      "classification_basis": "script.js의 기존 큐브 색상 텍스처",
+      "bytes": 9002,
+      "sha256": "d5ad240cd7e3321cb0dbcad5c36cf0fd5a908c4543d3111c46d239e38d86bde3",
+      "width_px": 492,
+      "height_px": 470,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/blueprint.png",
+      "destination": "assets/tree/blueprint.png",
+      "classification_basis": "파일명 또는 tree.html 참조",
+      "bytes": 866531,
+      "sha256": "0dda13346a667e429597f81715178fe30c6be77fad720b943d8d0b436e720a66",
+      "width_px": 3818,
+      "height_px": 2398,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/chair1.png",
+      "destination": "assets/chair/chair1.png",
+      "classification_basis": "파일명 기준의 임시 묶음; 독립 프로젝트로 확정하지 않음",
+      "bytes": 2984051,
+      "sha256": "53a9d56704ccc94db1a3f73dfd51205905f81a11903f03628f2dc12b5f32ab2a",
+      "width_px": 1890,
+      "height_px": 1417,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/coding/code.png",
+      "destination": "assets/coding/code.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 1080194,
+      "sha256": "2b618c61a1ed246f9a006adf1a26d66f64c24cd1a7c638cb5f051cfdad690aee",
+      "width_px": 1394,
+      "height_px": 1526,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/coding/main.png",
+      "destination": "assets/coding/main.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 267112,
+      "sha256": "55d0462c59c17a1474ebc2ae8284e0d697a6be9aae38418f7d4f94c1f0a7dfb2",
+      "width_px": 3342,
+      "height_px": 1972,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/coffee.png",
+      "destination": "assets/object/coffee.png",
+      "classification_basis": "파일명과 object.html의 커피숍/안경원 작업 설명",
+      "bytes": 1937232,
+      "sha256": "58eedfee7c6cd4b874fe2ba0b4cb00410b09ce289c96a2121ebfced8ccf90a32",
+      "width_px": 2383,
+      "height_px": 1685,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/coffee_back.png",
+      "destination": "assets/object/coffee_back.png",
+      "classification_basis": "파일명과 object.html의 커피숍/안경원 작업 설명",
+      "bytes": 75752,
+      "sha256": "4bc2f6bc52f07383e37d1bca78c76a3d212dd0af7e632ee4a8f11eecdb22aa05",
+      "width_px": 1191,
+      "height_px": 1685,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/coffee_front.png",
+      "destination": "assets/object/coffee_front.png",
+      "classification_basis": "파일명과 object.html의 커피숍/안경원 작업 설명",
+      "bytes": 1790876,
+      "sha256": "ff789cfc49b30648f24dcea445064deb63107f826d3ea370fb34d3f25b47198c",
+      "width_px": 1191,
+      "height_px": 1684,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/dataspace/ar testing 1.gif",
+      "destination": "assets/dataspace/ar testing 1.gif",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 25415160,
+      "sha256": "c841b95a7ebb4ffe93b8d7c71940b4b8a0cf958d72a36c9ef190889874f7e311",
+      "width_px": 592,
+      "height_px": 592,
+      "frames": 157,
+      "detected_image_format": "GIF"
+    },
+    {
+      "source": "images/dataspace/ar testing 2.gif",
+      "destination": "assets/dataspace/ar testing 2.gif",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 4285610,
+      "sha256": "b19f874c99e2070991b68f686c6be0be08e6c896de943e0c554f200cebdcc655",
+      "width_px": 480,
+      "height_px": 480,
+      "frames": 76,
+      "detected_image_format": "GIF"
+    },
+    {
+      "source": "images/dataspace/colors.jpeg",
+      "destination": "assets/dataspace/colors.jpeg",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 136617,
+      "sha256": "e7ae892766cc00686c543d0635382511d54d9aac5f989674d596118a742205f2",
+      "width_px": 2556,
+      "height_px": 1924,
+      "frames": 1,
+      "detected_image_format": "JPEG"
+    },
+    {
+      "source": "images/dataspace/dreamlike_equirectangular-jpg_artificial_and_geometric_landscape_408840360_9404807.jpg",
+      "destination": "assets/dataspace/dreamlike_equirectangular-jpg_artificial_and_geometric_landscape_408840360_9404807.jpg",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 545286,
+      "sha256": "c8895dfb85116e39ab89bdcc5e697d054921d95cdeeaa3e0bd09351ff08c3ac9",
+      "width_px": 6144,
+      "height_px": 3072,
+      "frames": 1,
+      "detected_image_format": "JPEG"
+    },
+    {
+      "source": "images/dataspace/dreamlike_equirectangular-jpg_landscape_with_coloured_neon_505728361_9404192.jpg",
+      "destination": "assets/dataspace/dreamlike_equirectangular-jpg_landscape_with_coloured_neon_505728361_9404192.jpg",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 569783,
+      "sha256": "7359655e71549d36cb0f0e069e4b13816037c9d27b28d06e6c0f6ca01b7101c5",
+      "width_px": 6144,
+      "height_px": 3072,
+      "frames": 1,
+      "detected_image_format": "JPEG"
+    },
+    {
+      "source": "images/dataspace/ead1.mp4",
+      "destination": "assets/dataspace/ead1.mp4",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 753271,
+      "sha256": "d3e1c3c8999704dcc1a8ed059ecf6d119c35219b4bfac8a43c2341076d22a4cf"
+    },
+    {
+      "source": "images/dataspace/pop-data.png",
+      "destination": "assets/dataspace/pop-data.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 93123,
+      "sha256": "d273ba82a9ce045b1560edff2ce63a50ea3536d2746933a656b659924b6608d6",
+      "width_px": 3188,
+      "height_px": 1650,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/dataspace/pop.mp4",
+      "destination": "assets/dataspace/pop.mp4",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 17027680,
+      "sha256": "de955d516ce36d13ade2f940a4cd75a326d3e784b7554d1b6dfbee402fa38b52"
+    },
+    {
+      "source": "images/dataspace/rnb-dreamy.mp4",
+      "destination": "assets/dataspace/rnb-dreamy.mp4",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 4434082,
+      "sha256": "6ac2215e3e135d163ca0e3573ed73e86d375cea06f7650244c3eb3e063da5e9a"
+    },
+    {
+      "source": "images/dataspace/rock-panorama.mp4",
+      "destination": "assets/dataspace/rock-panorama.mp4",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 5473753,
+      "sha256": "2ababc8bf91eda98554625379a15725cdf61abc63f5bd7c0b16d281418cd68db"
+    },
+    {
+      "source": "images/dataspace/sur2.png",
+      "destination": "assets/dataspace/sur2.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 595792,
+      "sha256": "8b98ae1bd597fc06cbb77ec03484f4d5023bcf32ef867bab0bffa05ba1280e8f",
+      "width_px": 2318,
+      "height_px": 1730,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/dinav/1.png",
+      "destination": "assets/dinav/1.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 417818,
+      "sha256": "c4db08a466c5b4c165b919b671746408fb8f8ad3a293599dcd49814758f6576f",
+      "width_px": 1240,
+      "height_px": 1280,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/dinav/2.png",
+      "destination": "assets/dinav/2.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 427372,
+      "sha256": "7cb858eb232291cb6bb1b46fe9d5f5e8c4930e71034247004bfe54d0aeea813e",
+      "width_px": 1242,
+      "height_px": 1286,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/dinav/3.png",
+      "destination": "assets/dinav/3.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 290502,
+      "sha256": "aabe45c0b0712331854a5f4f576a7ab774ffb5255909f7ea0e8b225857ec8f9f",
+      "width_px": 1260,
+      "height_px": 1292,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/dinav/4.png",
+      "destination": "assets/dinav/4.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 336976,
+      "sha256": "4afd9f6ed219cb8598e20f2bfedd7d9b6b73034960f471794aa66075f3783a1f",
+      "width_px": 1308,
+      "height_px": 1216,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/dinav/cas1.png",
+      "destination": "assets/dinav/cas1.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 593139,
+      "sha256": "2b239fea3f054655d31d2eff8b8c1b253fcc8f02eb02425446ba5fb9cd3562de",
+      "width_px": 3346,
+      "height_px": 1726,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/dinav/cascading.png",
+      "destination": "assets/dinav/cascading.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 221984,
+      "sha256": "b2d1c62ace7dce363f112902a37616560787116a6d45f509d46db24657b1d92f",
+      "width_px": 2816,
+      "height_px": 1716,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/dinav/main.png",
+      "destination": "assets/dinav/main.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 1096967,
+      "sha256": "d182b720662351f80ad94e5f2dfb7f8e65eab5f4dbc826d840b74246b6dd0870",
+      "width_px": 3334,
+      "height_px": 1848,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/dinav/manifest.png",
+      "destination": "assets/dinav/manifest.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 213702,
+      "sha256": "5ae96f0f3c00f88925a72620b6a3f533041251833c251f084d76123aa4ab9351",
+      "width_px": 2510,
+      "height_px": 1570,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/dinav/os1.jpg",
+      "destination": "assets/dinav/os1.jpg",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 4595567,
+      "sha256": "6877c8e123b52bf513d71cd0aedbd81055023465ea265a8c4cfccb81e1948b4d",
+      "width_px": 5578,
+      "height_px": 2739,
+      "frames": 1,
+      "detected_image_format": "JPEG"
+    },
+    {
+      "source": "images/dinav/os2.jpg",
+      "destination": "assets/dinav/os2.jpg",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 7534373,
+      "sha256": "bb5fc47e920144730f4d021f9a43d40fe0cd4d7b92e12fdd73ac78943becba31",
+      "width_px": 6000,
+      "height_px": 4000,
+      "frames": 1,
+      "detected_image_format": "JPEG"
+    },
+    {
+      "source": "images/dinav/p1-2.jpg",
+      "destination": "assets/dinav/p1-2.jpg",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 2420252,
+      "sha256": "ad63001d5ca0029562862dcf6a2ccd7e9f3220bb06122d9780a905692b2e1058",
+      "width_px": 6000,
+      "height_px": 4000,
+      "frames": 1,
+      "detected_image_format": "JPEG"
+    },
+    {
+      "source": "images/dinav/pt-1.jpg",
+      "destination": "assets/dinav/pt-1.jpg",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 1994568,
+      "sha256": "e7c4910b8d4ab14ae49edce94026f269a40d36d01f329932735bc90af391f85a",
+      "width_px": 6000,
+      "height_px": 4000,
+      "frames": 1,
+      "detected_image_format": "JPEG"
+    },
+    {
+      "source": "images/dinav/user-test.mp4",
+      "destination": "assets/dinav/user-test.mp4",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 8202611,
+      "sha256": "e4b2c34cdfa508eea09dc989c5213d1ba1a508184f9d9fc0e89ecb655b95c41e"
+    },
+    {
+      "source": "images/dinav/ut-p2-0.2.png",
+      "destination": "assets/dinav/ut-p2-0.2.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 13030687,
+      "sha256": "de49c5a3a341168a0a54d641ccbd0e873c0c47ffe2087b64a6bcbe8a97fa9b95",
+      "width_px": 6000,
+      "height_px": 4000,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/dinav/ut-p2-0.4.png",
+      "destination": "assets/dinav/ut-p2-0.4.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 13057698,
+      "sha256": "d21fb21c0bb13dd6884843fa3b9b05d50f88a4a6b6d30fff2e797d96ed6f2947",
+      "width_px": 6000,
+      "height_px": 4000,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/dinav/ut-p2-0.jpg",
+      "destination": "assets/dinav/ut-p2-0.jpg",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 4382017,
+      "sha256": "e068c5323dc7c6f6582723a06bacdb738ec7f708af9a327fff9142809a204300",
+      "width_px": 6000,
+      "height_px": 4000,
+      "frames": 1,
+      "detected_image_format": "JPEG"
+    },
+    {
+      "source": "images/dinav/ut-p2-2.jpg",
+      "destination": "assets/dinav/ut-p2-2.jpg",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 4657858,
+      "sha256": "fe4e610ad9990f6fce6c5f5afd79a181f7ba7940e66059fa974ab4a231f66bf9",
+      "width_px": 6000,
+      "height_px": 4000,
+      "frames": 1,
+      "detected_image_format": "JPEG"
+    },
+    {
+      "source": "images/dinav/ut-p2-3.jpg",
+      "destination": "assets/dinav/ut-p2-3.jpg",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 5069896,
+      "sha256": "94a60047bc7be4525d6d0ed841b7bc88859663960a338501303c68fa8ab4bfcf",
+      "width_px": 6000,
+      "height_px": 4000,
+      "frames": 1,
+      "detected_image_format": "JPEG"
+    },
+    {
+      "source": "images/dinav/ut-p2-3.png",
+      "destination": "assets/dinav/ut-p2-3.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 15475511,
+      "sha256": "8ecbc40cf4ad6494e3d4f209d7521ccdacbb82816f575c958558a446db99f958",
+      "width_px": 6000,
+      "height_px": 4000,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/dinav/web2.png",
+      "destination": "assets/dinav/web2.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 1089267,
+      "sha256": "ea39e873c60234fc0054597b476b5e3328782b9d0ef2ff6eb49f2fec7f3fe8bb",
+      "width_px": 3354,
+      "height_px": 1734,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/dinav/website 1 _vid_v7.mp4",
+      "destination": "assets/dinav/website 1 _vid_v7.mp4",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 14791730,
+      "sha256": "810b651956ac2d9f448e8c420526cfd866a64c87924c629d2ef459761f055417"
+    },
+    {
+      "source": "images/dinav/website2video.mp4",
+      "destination": "assets/dinav/website2video.mp4",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 16938455,
+      "sha256": "f8fc30b81d6376ed8d33bdb083e503ddbd05a6cdbbc7da9b7bbf4eb5ec88ec4f"
+    },
+    {
+      "source": "images/dyson/cover.png",
+      "destination": "assets/dyson/cover.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 3251471,
+      "sha256": "1653dd8f29cf8c8d81de908d68a08549c1fecd3053d385e80c16125e9d443716",
+      "width_px": 1822,
+      "height_px": 1020,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/dyson/look.png",
+      "destination": "assets/dyson/look.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 1259547,
+      "sha256": "25d900ab2876801201a7c943318daa05b741bb8de78144864858062b586298bd",
+      "width_px": 1300,
+      "height_px": 730,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/dyson/phase2.png",
+      "destination": "assets/dyson/phase2.png",
+      "classification_basis": "기존 작업별 폴더 이름; object.html의 참조 관계",
+      "bytes": 1472900,
+      "sha256": "e7e2c773da0d481d791ad66c68be02580cc766fbb35fd27a4f4aa2c6bd178b15",
+      "width_px": 1298,
+      "height_px": 726,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/favicon cube portfolio copy.png",
+      "destination": "assets/shared/icons/favicon cube portfolio copy.png",
+      "classification_basis": "기존 공용 아이콘",
+      "bytes": 2395,
+      "sha256": "11d2f5ffd681442211793c37e6538375056b00fd8da6c91e84e7f85355574aee",
+      "width_px": 16,
+      "height_px": 16,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/favicon.ico",
+      "destination": "assets/shared/icons/favicon.ico",
+      "classification_basis": "기존 공용 아이콘",
+      "bytes": 15406,
+      "sha256": "a897f29b39d5bc2f7f9872cc98731fc6e5f124db5b0c667308b509f0c114eebf",
+      "width_px": 48,
+      "height_px": 48,
+      "frames": 1,
+      "detected_image_format": "ICO"
+    },
+    {
+      "source": "images/foldingscreen.jpg",
+      "destination": "assets/tree/foldingscreen.jpg",
+      "classification_basis": "파일명 또는 tree.html 참조",
+      "bytes": 82866,
+      "sha256": "e5cdd209314b85aeeaa38acda1e5782ebc96bddee7678fd9d65621dd35639643",
+      "width_px": 1170,
+      "height_px": 554,
+      "frames": 1,
+      "detected_image_format": "JPEG"
+    },
+    {
+      "source": "images/foldingscreen2.jpg",
+      "destination": "assets/tree/foldingscreen2.jpg",
+      "classification_basis": "파일명 또는 tree.html 참조",
+      "bytes": 117310,
+      "sha256": "88ee98c29cab5c8681bb27b7175a3f54a64705386def5bd10b2df207b2d1db05",
+      "width_px": 1170,
+      "height_px": 681,
+      "frames": 1,
+      "detected_image_format": "JPEG"
+    },
+    {
+      "source": "images/green.png",
+      "destination": "assets/shared/cube-textures/green.png",
+      "classification_basis": "script.js의 기존 큐브 색상 텍스처",
+      "bytes": 10326,
+      "sha256": "9d0bd37a98ad1f5f6acc58442700a6a66dcd1d3be0fcb37e9eb24049a8a3443a",
+      "width_px": 576,
+      "height_px": 532,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/m1.png",
+      "destination": "assets/mushrooms/m1.png",
+      "classification_basis": "파일명 또는 mushrooms.html 참조",
+      "bytes": 470179,
+      "sha256": "487df9409614305eea729fdd8620fe60775172adbd44bda9aa91886265a8dd02",
+      "width_px": 636,
+      "height_px": 640,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/m2.png",
+      "destination": "assets/mushrooms/m2.png",
+      "classification_basis": "파일명 또는 mushrooms.html 참조",
+      "bytes": 479611,
+      "sha256": "4f2c77e536074203c507805cb8cdbb3e9ecc3179673fe28d576071ffde79297d",
+      "width_px": 564,
+      "height_px": 862,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/m3.png",
+      "destination": "assets/mushrooms/m3.png",
+      "classification_basis": "파일명 또는 mushrooms.html 참조",
+      "bytes": 466379,
+      "sha256": "5a599f67f148a8070ae09735e5a134d371280cae8f932ec2f5970348ca4a9c7f",
+      "width_px": 1000,
+      "height_px": 1506,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/mushyoutube.png",
+      "destination": "assets/mushrooms/mushyoutube.png",
+      "classification_basis": "파일명 또는 mushrooms.html 참조",
+      "bytes": 4790844,
+      "sha256": "3028181327ec4d1eb6360792f97afb1d841eabe4a324ca48faf48e8995e0321c",
+      "width_px": 2190,
+      "height_px": 1368,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/mushyoutube2.png",
+      "destination": "assets/mushrooms/mushyoutube2.png",
+      "classification_basis": "파일명 또는 mushrooms.html 참조",
+      "bytes": 4361836,
+      "sha256": "63c63d51ab3ff3f17bb14ac10250435928d6dd97db9527cd5674f31992c3a630",
+      "width_px": 1928,
+      "height_px": 1318,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/optical.png",
+      "destination": "assets/object/optical.png",
+      "classification_basis": "파일명과 object.html의 커피숍/안경원 작업 설명",
+      "bytes": 2203533,
+      "sha256": "2db1be05cc389b1bc97900e8abd1f35c227cb889780cd759a9b569baec7d125b",
+      "width_px": 2383,
+      "height_px": 1685,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/optical_back.png",
+      "destination": "assets/object/optical_back.png",
+      "classification_basis": "파일명과 object.html의 커피숍/안경원 작업 설명",
+      "bytes": 69022,
+      "sha256": "595a9d863de553fa8d247310b567102fb604b3763a88a2f77e6aaaad6d26a363",
+      "width_px": 1191,
+      "height_px": 1684,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/optical_front.png",
+      "destination": "assets/object/optical_front.png",
+      "classification_basis": "파일명과 object.html의 커피숍/안경원 작업 설명",
+      "bytes": 2063964,
+      "sha256": "f486e7cd68384cb1674f7c9d7f66f9afbb0f3fb40810e086d4bf831946716f5c",
+      "width_px": 1191,
+      "height_px": 1684,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/pixels1.png",
+      "destination": "assets/pixels/pixels1.png",
+      "classification_basis": "파일명",
+      "bytes": 61261,
+      "sha256": "a88b02563509352bf4a17283d13472b889d7a0c8186e9090e5953b3325096a36",
+      "width_px": 843,
+      "height_px": 1191,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/pixels1page.png",
+      "destination": "assets/pixels/pixels1page.png",
+      "classification_basis": "파일명",
+      "bytes": 67430,
+      "sha256": "6fe7f8631dc360c75077459fadd26ad8dcc9927afe6a79f40dd63c9852603d05",
+      "width_px": 763,
+      "height_px": 1078,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/pixels2.png",
+      "destination": "assets/pixels/pixels2.png",
+      "classification_basis": "파일명",
+      "bytes": 67168,
+      "sha256": "043f4842a59ed0233a651c65a7852ceb1a5f83e22ae289db728d611a830a62aa",
+      "width_px": 842,
+      "height_px": 1191,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/pixels2page.png",
+      "destination": "assets/pixels/pixels2page.png",
+      "classification_basis": "파일명",
+      "bytes": 532350,
+      "sha256": "8c8f379b40a79232749f5c6b2cd6cbd6993cadba9bb8135db8d52fe766d82106",
+      "width_px": 1532,
+      "height_px": 1084,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/pixels3page.png",
+      "destination": "assets/pixels/pixels3page.png",
+      "classification_basis": "파일명",
+      "bytes": 95737,
+      "sha256": "867c55792b38a4ac631c254665c985ae378cc8771e5cd1dc58e2d4966ed510f0",
+      "width_px": 761,
+      "height_px": 1078,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/pixels3pro.png",
+      "destination": "assets/pixels/pixels3pro.png",
+      "classification_basis": "파일명",
+      "bytes": 1157591,
+      "sha256": "0212d616ec1af172cd86c098beb6035e68df72e0dfc31c96784237878fa3b88b",
+      "width_px": 2134,
+      "height_px": 1338,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/pixels4pro.png",
+      "destination": "assets/pixels/pixels4pro.png",
+      "classification_basis": "파일명",
+      "bytes": 1866424,
+      "sha256": "8545543bc4d976dc16ce758ec17a9850de254576d849c6cffc7f46744ffb8d4f",
+      "width_px": 2140,
+      "height_px": 1432,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/pixels_blackbackground.png",
+      "destination": "assets/pixels/pixels_blackbackground.png",
+      "classification_basis": "파일명",
+      "bytes": 378319,
+      "sha256": "6f5ed2a93a723a1342d583c2f98907a5c543d2502d293c2cf1203d9ee9942ae6",
+      "width_px": 3508,
+      "height_px": 2480,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/pixels_blackbackground2.png",
+      "destination": "assets/pixels/pixels_blackbackground2.png",
+      "classification_basis": "파일명",
+      "bytes": 441356,
+      "sha256": "4bcba37e3b687c3f3929c2c8e587d817c2fda9b5001892f4e5d80e8f4cdf444f",
+      "width_px": 3508,
+      "height_px": 2480,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/pixels_blackbackground3.png",
+      "destination": "assets/pixels/pixels_blackbackground3.png",
+      "classification_basis": "파일명",
+      "bytes": 729591,
+      "sha256": "93783ab4d927d958a1b22957696cbde4de91760d4e38d7d89aa9cdf9767c3c52",
+      "width_px": 3508,
+      "height_px": 2480,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/pixels_greybackground.png",
+      "destination": "assets/pixels/pixels_greybackground.png",
+      "classification_basis": "파일명",
+      "bytes": 380008,
+      "sha256": "6b1be200f8f13327cca27b625555268e6968b798ff04031d4fdeae58e2a0469c",
+      "width_px": 3508,
+      "height_px": 2480,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/pixels_greybackground.webp",
+      "destination": "assets/pixels/pixels_greybackground.webp",
+      "classification_basis": "파일명",
+      "bytes": 116442,
+      "sha256": "3df93cbbf2158bfbe17693af81ccfdb8c31beaca8b891a3547f1ae5a7c4fa93e",
+      "width_px": 3508,
+      "height_px": 2480,
+      "frames": 1,
+      "detected_image_format": "WEBP"
+    },
+    {
+      "source": "images/pixels_greybackground2.png",
+      "destination": "assets/pixels/pixels_greybackground2.png",
+      "classification_basis": "파일명",
+      "bytes": 443802,
+      "sha256": "20a85550cd65fea432a551e00ebae5bbb9054a11d3a780e0b8ee0955d2357d11",
+      "width_px": 3508,
+      "height_px": 2480,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/pixels_greybackground2.webp",
+      "destination": "assets/pixels/pixels_greybackground2.webp",
+      "classification_basis": "파일명",
+      "bytes": 133372,
+      "sha256": "e214606626129712dae320474dd87894da731933be919db37ab8bd25b140f237",
+      "width_px": 3508,
+      "height_px": 2480,
+      "frames": 1,
+      "detected_image_format": "WEBP"
+    },
+    {
+      "source": "images/pixels_greybackground3.png",
+      "destination": "assets/pixels/pixels_greybackground3.png",
+      "classification_basis": "파일명",
+      "bytes": 732215,
+      "sha256": "212ec4160db7eb9af2fbef746f9148a1382a942be534922824ec14eeb98d3863",
+      "width_px": 3508,
+      "height_px": 2480,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/pixels_greybackground3.webp",
+      "destination": "assets/pixels/pixels_greybackground3.webp",
+      "classification_basis": "파일명",
+      "bytes": 165862,
+      "sha256": "244f1ac114b258723a10dd40c8fb0389839d8442ce3f2b6b1beb49896f58157e",
+      "width_px": 3508,
+      "height_px": 2480,
+      "frames": 1,
+      "detected_image_format": "WEBP"
+    },
+    {
+      "source": "images/pixelslayout.png",
+      "destination": "assets/pixels/pixelslayout.png",
+      "classification_basis": "파일명",
+      "bytes": 232665,
+      "sha256": "0132d1870bfd2dc4d36271367417d33d46a1c62d624cb1ddfa8a158f6ce7840f",
+      "width_px": 843,
+      "height_px": 1191,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/pixelssmall.png",
+      "destination": "assets/pixels/pixelssmall.png",
+      "classification_basis": "파일명",
+      "bytes": 74547,
+      "sha256": "0f91ad9458474844f9a873e77346e2dd316444309345f671f552b38cfefc983b",
+      "width_px": 715,
+      "height_px": 629,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/poster re objec.pdf",
+      "destination": "assets/object/poster re objec.pdf",
+      "classification_basis": "파일명과 object.html의 커피숍/안경원 작업 설명",
+      "bytes": 34999539,
+      "sha256": "8a591632c9a1af051d0eb33af23588ac6bbfe5718e21fbdafbb0cfadcbfedf8d"
+    },
+    {
+      "source": "images/red.png",
+      "destination": "assets/shared/cube-textures/red.png",
+      "classification_basis": "script.js의 기존 큐브 색상 텍스처",
+      "bytes": 16668,
+      "sha256": "e317597d691cbd09001cbca1dfcb9ab06a34aeaddd5f1c2cf999218505ccb0b7",
+      "width_px": 818,
+      "height_px": 772,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/tree_black.png",
+      "destination": "assets/tree/tree_black.png",
+      "classification_basis": "파일명 또는 tree.html 참조",
+      "bytes": 75260,
+      "sha256": "53f0bd568d99367f1c927e945cd654b0bc6388adaf0b9d50b213282635d44bdc",
+      "width_px": 758,
+      "height_px": 646,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/tree_sketch.png",
+      "destination": "assets/tree/tree_sketch.png",
+      "classification_basis": "파일명 또는 tree.html 참조",
+      "bytes": 3853050,
+      "sha256": "bdd9b69238f0ec4d68079bc28bfd0413563b35a7c3f90145693ec11e8324122c",
+      "width_px": 4030,
+      "height_px": 2949,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/treeback.png",
+      "destination": "assets/tree/treeback.png",
+      "classification_basis": "파일명 또는 tree.html 참조",
+      "bytes": 7884918,
+      "sha256": "dbc99d697f598064d2f47902841560d69579fee0ac166f53948cd427816e9272",
+      "width_px": 2548,
+      "height_px": 1814,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/treeback1.png",
+      "destination": "assets/tree/treeback1.png",
+      "classification_basis": "파일명 또는 tree.html 참조",
+      "bytes": 2964110,
+      "sha256": "2ef73120cccd69b9897171d3b0003399196f9630683385e237540c24d341b1a7",
+      "width_px": 2542,
+      "height_px": 1758,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/treebook1.png",
+      "destination": "assets/tree/treebook1.png",
+      "classification_basis": "파일명 또는 tree.html 참조",
+      "bytes": 5325399,
+      "sha256": "b42f2a21e8f28a298faa6d52646fc6065b2995d9601b27792085b1bbb9984d85",
+      "width_px": 3024,
+      "height_px": 4032,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/treebook1.webp",
+      "destination": "assets/tree/treebook1.webp",
+      "classification_basis": "파일명 또는 tree.html 참조",
+      "bytes": 779412,
+      "sha256": "5f63f828265c4b17cc9e9b9f52e2f5202cf3d055c00134fc8bcc666fd058c538",
+      "width_px": 3024,
+      "height_px": 4032,
+      "frames": 1,
+      "detected_image_format": "WEBP"
+    },
+    {
+      "source": "images/treebook2-1.png",
+      "destination": "assets/tree/treebook2-1.png",
+      "classification_basis": "파일명 또는 tree.html 참조",
+      "bytes": 2151993,
+      "sha256": "16b00682469cdcc2c7883fbb9965f8e2cf3342a6790848fb89b5565ad50d3f16",
+      "width_px": 2709,
+      "height_px": 2673,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/treebook2-2.png",
+      "destination": "assets/tree/treebook2-2.png",
+      "classification_basis": "파일명 또는 tree.html 참조",
+      "bytes": 2271557,
+      "sha256": "33e2e91bc1722875843a019b68aeb4b9131e1e32536956b6326ddaa31c17827c",
+      "width_px": 3024,
+      "height_px": 2673,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/treebook2-2.webp",
+      "destination": "assets/tree/treebook2-2.webp",
+      "classification_basis": "파일명 또는 tree.html 참조",
+      "bytes": 505308,
+      "sha256": "b6d5e46bd70822db7d1df72984421943442a8198508a022ce77f825dbada4a47",
+      "width_px": 3024,
+      "height_px": 2673,
+      "frames": 1,
+      "detected_image_format": "WEBP"
+    },
+    {
+      "source": "images/treebook2.png",
+      "destination": "assets/tree/treebook2.png",
+      "classification_basis": "파일명 또는 tree.html 참조",
+      "bytes": 3726568,
+      "sha256": "00edbd5c2155a359f12c968e9bacdcb6a0a57b226746b4681766e63169942f2b",
+      "width_px": 3024,
+      "height_px": 2984,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/treebook3.png",
+      "destination": "assets/tree/treebook3.png",
+      "classification_basis": "파일명 또는 tree.html 참조",
+      "bytes": 3617933,
+      "sha256": "d2134d161132880c72f5da46bacec9aada6e29ca044de0685221323fa2d197b0",
+      "width_px": 3024,
+      "height_px": 2673,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/treebook3.webp",
+      "destination": "assets/tree/treebook3.webp",
+      "classification_basis": "파일명 또는 tree.html 참조",
+      "bytes": 542516,
+      "sha256": "d3c9757abeb5a9726dbfa4747c24e178602ae96f376c557bee8fe5e4613be87d",
+      "width_px": 3024,
+      "height_px": 2673,
+      "frames": 1,
+      "detected_image_format": "WEBP"
+    },
+    {
+      "source": "images/treefront1.png",
+      "destination": "assets/tree/treefront1.png",
+      "classification_basis": "파일명 또는 tree.html 참조",
+      "bytes": 5138029,
+      "sha256": "057b31d73235052e6bb96eeb6df735257a5630f3464c5370e0877bd7ad33fdd6",
+      "width_px": 1960,
+      "height_px": 1388,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "images/treesketch.png",
+      "destination": "assets/tree/treesketch.png",
+      "classification_basis": "파일명 또는 tree.html 참조",
+      "bytes": 354607,
+      "sha256": "f7faa29bfb59cdad16495e6860a2284b159cb88d12d04ef72f74b636b981fd9e",
+      "detected_file_type": "ISO Media, HEIF Image HEVC Main or Main Still Picture Profile",
+      "metadata_note": "Pillow가 이 이미지 형식을 식별하지 못함. 원본 바이트 그대로 보존. 확장자와 실제 형식 확인 필요."
+    },
+    {
+      "source": "images/yellow.png",
+      "destination": "assets/shared/cube-textures/yellow.png",
+      "classification_basis": "script.js의 기존 큐브 색상 텍스처",
+      "bytes": 12448,
+      "sha256": "2c503d4f2db178706fb3123149ca69f19f341d9701862455f5f988dfad74d9dc",
+      "width_px": 668,
+      "height_px": 616,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    },
+    {
+      "source": "videos/3msuhrooms.mp4",
+      "destination": "assets/mushrooms/3msuhrooms.mp4",
+      "classification_basis": "파일명 또는 mushrooms.html 참조",
+      "bytes": 13236704,
+      "sha256": "5bd0d324df7aef36a253166f44fb916acc1d2458bdc65765863c775fe749e171"
+    },
+    {
+      "source": "videos/c1.mov",
+      "destination": "assets/coding/c1.mov",
+      "classification_basis": "codes.html 참조",
+      "bytes": 10152435,
+      "sha256": "7c833a53cd9dc362d0fc8ddced57a8929f01ce66f4dc088634dc3f768670ca44"
+    },
+    {
+      "source": "videos/c2.mov",
+      "destination": "assets/coding/c2.mov",
+      "classification_basis": "codes.html 참조",
+      "bytes": 23503652,
+      "sha256": "df35c325dcfde6a568f23e8c488a70002f85b04038e5d26d3a51f951edde6155"
+    },
+    {
+      "source": "videos/c3.mov",
+      "destination": "assets/coding/c3.mov",
+      "classification_basis": "codes.html 참조",
+      "bytes": 45451971,
+      "sha256": "cd15c3c12fcdf7451fcff3e2f5413ca7397b387e88e18cf7e3a220a9633be7b2"
+    },
+    {
+      "source": "fonts/cascadia.woff",
+      "destination": "assets/shared/fonts/cascadia.woff",
+      "classification_basis": "기존 폰트 파일; 새 사이트의 폰트 선택을 뜻하지 않음",
+      "bytes": 33680,
+      "sha256": "b8c648725b927dff8cd11a2569c0389ee1a11a7eb606a0fde71bd2cfab4161f8"
+    },
+    {
+      "source": "fonts/hack-bold.ttf",
+      "destination": "assets/shared/fonts/hack-bold.ttf",
+      "classification_basis": "기존 폰트 파일; 새 사이트의 폰트 선택을 뜻하지 않음",
+      "bytes": 317628,
+      "sha256": "5bbf531eff7f8a0c2559c9a0656718e2828a012a9b1f60b5f54006d59a4de8d4"
+    },
+    {
+      "source": "fonts/hack-bolditalic.ttf",
+      "destination": "assets/shared/fonts/hack-bolditalic.ttf",
+      "classification_basis": "기존 폰트 파일; 새 사이트의 폰트 선택을 뜻하지 않음",
+      "bytes": 322288,
+      "sha256": "64f74a079700b7dfe128551a1e28875d5ba980971e55f5e0f0596e37bdc6a6bc"
+    },
+    {
+      "source": "fonts/hack-italic.ttf",
+      "destination": "assets/shared/fonts/hack-italic.ttf",
+      "classification_basis": "기존 폰트 파일; 새 사이트의 폰트 선택을 뜻하지 않음",
+      "bytes": 316156,
+      "sha256": "096fb67a2b85f3c866e9cb3e965b27c2c10b977315f4d3d7f095674be35091c1"
+    },
+    {
+      "source": "fonts/hack-regular.ttf",
+      "destination": "assets/shared/fonts/hack-regular.ttf",
+      "classification_basis": "기존 폰트 파일; 새 사이트의 폰트 선택을 뜻하지 않음",
+      "bytes": 309408,
+      "sha256": "15f55cc0c85a2988d2b4b3a8cdb5d77fdfbaf319e1bb5309d725db9818fb7125"
+    },
+    {
+      "source": "fonts/px-grotesk-regular.ttf",
+      "destination": "assets/shared/fonts/px-grotesk-regular.ttf",
+      "classification_basis": "기존 폰트 파일; 새 사이트의 폰트 선택을 뜻하지 않음",
+      "bytes": 48264,
+      "sha256": "3e2181c1096ef2d9acc4430a10a6ae94a35c2c643e03af18709e9714ec798ff3"
+    },
+    {
+      "source": "icons/arrow.png",
+      "destination": "assets/shared/icons/arrow.png",
+      "classification_basis": "기존 아이콘 파일",
+      "bytes": 10282,
+      "sha256": "21376ec88abb9fcf2236b844131ab3652600611d18f1408eb431f4717c427f81",
+      "width_px": 1024,
+      "height_px": 1024,
+      "frames": 1,
+      "detected_image_format": "PNG"
+    }
+  ],
+  "metadata_warnings": [
+    {
+      "source": "images/treesketch.png",
+      "detected_file_type": "ISO Media, HEIF Image HEVC Main or Main Still Picture Profile"
+    }
+  ],
+  "excluded": [
+    {
+      "source": "images/.DS_Store",
+      "reason": "시스템 파일"
+    },
+    {
+      "source": "images/1 2.jpg",
+      "reason": "작업명이 없는 범용/숫자 이름; 요청에 따라 제외"
+    },
+    {
+      "source": "images/1.1.png",
+      "reason": "작업명이 없는 범용/숫자 이름; 요청에 따라 제외"
+    },
+    {
+      "source": "images/1.1.webp",
+      "reason": "작업명이 없는 범용/숫자 이름; 요청에 따라 제외"
+    },
+    {
+      "source": "images/1.gif",
+      "reason": "작업명이 없는 범용/숫자 이름; 요청에 따라 제외"
+    },
+    {
+      "source": "images/1.jpg",
+      "reason": "작업명이 없는 범용/숫자 이름; 요청에 따라 제외"
+    },
+    {
+      "source": "images/2.1.png",
+      "reason": "작업명이 없는 범용/숫자 이름; 요청에 따라 제외"
+    },
+    {
+      "source": "images/2.1.webp",
+      "reason": "작업명이 없는 범용/숫자 이름; 요청에 따라 제외"
+    },
+    {
+      "source": "images/2.gif",
+      "reason": "작업명이 없는 범용/숫자 이름; 요청에 따라 제외"
+    },
+    {
+      "source": "images/2.jpg",
+      "reason": "작업명이 없는 범용/숫자 이름; 요청에 따라 제외"
+    },
+    {
+      "source": "images/3.1.png",
+      "reason": "작업명이 없는 범용/숫자 이름; 요청에 따라 제외"
+    },
+    {
+      "source": "images/3.1.webp",
+      "reason": "작업명이 없는 범용/숫자 이름; 요청에 따라 제외"
+    },
+    {
+      "source": "images/3.gif",
+      "reason": "작업명이 없는 범용/숫자 이름; 요청에 따라 제외"
+    },
+    {
+      "source": "images/3.jpg",
+      "reason": "작업명이 없는 범용/숫자 이름; 요청에 따라 제외"
+    },
+    {
+      "source": "images/3.png",
+      "reason": "작업명이 없는 범용/숫자 이름; 요청에 따라 제외"
+    },
+    {
+      "source": "images/4.jpg",
+      "reason": "작업명이 없는 범용/숫자 이름; 요청에 따라 제외"
+    },
+    {
+      "source": "images/4.png",
+      "reason": "작업명이 없는 범용/숫자 이름; 요청에 따라 제외"
+    },
+    {
+      "source": "images/5.png",
+      "reason": "작업명이 없는 범용/숫자 이름; 요청에 따라 제외"
+    },
+    {
+      "source": "images/Icon\r",
+      "reason": "시스템 파일"
+    },
+    {
+      "source": "images/absence reveal pages/Icon\r",
+      "reason": "시스템 파일"
+    },
+    {
+      "source": "images/absencebook/Icon\r",
+      "reason": "시스템 파일"
+    },
+    {
+      "source": "images/artboard 1.png",
+      "reason": "자동 생성된 범용 이름"
+    },
+    {
+      "source": "images/coding/Icon\r",
+      "reason": "시스템 파일"
+    },
+    {
+      "source": "images/dataspace/Icon\r",
+      "reason": "시스템 파일"
+    },
+    {
+      "source": "images/dataspace/Screenshot 2026-05-26 at 16.27.41.png",
+      "reason": "자동 생성된 범용 이름"
+    },
+    {
+      "source": "images/dataspace/Screenshot 2026-05-26 at 16.27.51.png",
+      "reason": "자동 생성된 범용 이름"
+    },
+    {
+      "source": "images/dinav/Icon\r",
+      "reason": "시스템 파일"
+    },
+    {
+      "source": "images/dyson/Icon\r",
+      "reason": "시스템 파일"
+    },
+    {
+      "source": "images/photo1.jpg",
+      "reason": "작업명이 없는 범용/숫자 이름; 요청에 따라 제외"
+    },
+    {
+      "source": "images/photo2.jpg",
+      "reason": "작업명이 없는 범용/숫자 이름; 요청에 따라 제외"
+    },
+    {
+      "source": "images/photo4.jpg",
+      "reason": "작업명이 없는 범용/숫자 이름; 요청에 따라 제외"
+    },
+    {
+      "source": "images/screenshot 2024-12-25 at 20.32.28.png",
+      "reason": "자동 생성된 범용 이름"
+    },
+    {
+      "source": "images/t6.jpg",
+      "reason": "작업명이 없는 범용/숫자 이름; 요청에 따라 제외"
+    },
+    {
+      "source": "images/t7.jpg",
+      "reason": "작업명이 없는 범용/숫자 이름; 요청에 따라 제외"
+    },
+    {
+      "source": "images/t8.jpg",
+      "reason": "작업명이 없는 범용/숫자 이름; 요청에 따라 제외"
+    },
+    {
+      "source": "images/t9.jpg",
+      "reason": "작업명이 없는 범용/숫자 이름; 요청에 따라 제외"
+    },
+    {
+      "source": "videos/1.mp4",
+      "reason": "작업명이 없는 범용/숫자 이름; 요청에 따라 제외"
+    },
+    {
+      "source": "videos/2.mov",
+      "reason": "작업명이 없는 범용/숫자 이름; 요청에 따라 제외"
+    },
+    {
+      "source": "videos/3.mp4",
+      "reason": "작업명이 없는 범용/숫자 이름; 요청에 따라 제외"
+    },
+    {
+      "source": "videos/Icon\r",
+      "reason": "시스템 파일"
+    },
+    {
+      "source": "fonts/Icon\r",
+      "reason": "시스템 파일"
+    },
+    {
+      "source": "icons/Icon\r",
+      "reason": "시스템 파일"
+    },
+    {
+      "source": "Screenshot 2026-05-26 at 16.06.53.png",
+      "reason": "루트의 자동 생성 스크린샷 이름"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>WTP 콘텐츠 편집</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/editor.css') }}">
+    <script src="{{ url_for('static', filename='js/editor.js') }}" defer></script>
+  </head>
+  <body>
+    <main>
+      <h1>콘텐츠 편집</h1>
+      <p>이 컴퓨터에서 사용하는 기본 편집 폼입니다. 저장한 콘텐츠의 메인 화면 배치는 아직 연결하지 않았습니다.</p>
+      <nav><a href="{{ url_for('index') }}">메인 화면</a> · <a href="{{ url_for('editor') }}">새 작품</a></nav>
+      <h2>저장된 작품</h2>
+      <ul>
+        {% for item in works %}
+        <li><a href="{{ url_for('editor', work=item.id) }}">{{ item.title }}</a> ({{ item.slug }})</li>
+        {% else %}<li>아직 저장된 작품이 없습니다.</li>{% endfor %}
+      </ul>
+      <h2>{{ '작품 수정' if work else '새 작품 만들기' }}</h2>
+      <form id="work-form" data-id="{{ work.id if work else '' }}" data-version="{{ work.version if work else '' }}">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+        <p><label>제목 <input name="title" required maxlength="300" value="{{ work.title if work else '' }}"></label></p>
+        <p><label>slug <input name="slug" required maxlength="120" pattern="[a-z0-9]+(-[a-z0-9]+)*" value="{{ work.slug if work else '' }}"></label> (예: tree, project-2026)</p>
+        <p><label>연도 <input name="year" maxlength="40" value="{{ work.year if work else '' }}"></label></p>
+        <p><label>설명<br><textarea name="description" rows="4" cols="60" maxlength="30000">
+{{ work.description if work else '' }}</textarea></label></p>
+        <p><label>작품 표시 순서 <input name="sort_order" type="number" min="0" max="2147483647" step="1" required value="{{ work.sort_order if work else 0 }}"></label></p>
+        <h3>콘텐츠</h3>
+        <div id="blocks">
+          {% for block in work.blocks if work %}{% include '_block_fields.html' %}{% endfor %}
+        </div>
+        <p><button id="add-block" type="button">블록 추가</button></p>
+        <p><button id="save-work" type="submit">저장</button></p>
+        <p id="save-status" role="status" aria-live="polite"></p>
+      </form>
+      <noscript>편집 내용을 저장하려면 JavaScript를 활성화해주세요.</noscript>
+      <details>
+        <summary>등록된 에셋 {{ assets|length }}개</summary>
+        <p>새 파일을 assets에 넣은 뒤 터미널에서 import-assets 명령을 다시 실행하면 목록에 나타납니다.</p>
+        <ul>{% for asset in assets %}
+          <li><a href="{{ asset.url }}" target="_blank" rel="noopener">{{ asset.relative_path }}</a> — {{ asset.media_type }}{% if asset.format_mismatch %} (확장자와 실제 형식이 다름){% endif %}</li>
+        {% endfor %}</ul>
+      </details>
+    </main>
+    <template id="block-template">{% with block={} %}{% include '_block_fields.html' %}{% endwith %}</template>
+  </body>
+</html>

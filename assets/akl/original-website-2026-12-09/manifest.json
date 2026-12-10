@@ -1,0 +1,338 @@
+{
+  "created": "2026-12-09",
+  "project": "AKL original website portfolio",
+  "screenshots": 13,
+  "detail_images": 2,
+  "process_images": 2,
+  "runtime_errors": [],
+  "source_build": [
+    {
+      "file": "assets/31-CLkQl3_1.webp",
+      "sha256": "9f19b02b822fdf768f3ab35bdfa4721fea6af68f9872e354e938f407b409a127"
+    },
+    {
+      "file": "assets/elk.bundled-BLe9foPP.js",
+      "sha256": "c33fefcadfd631d67267a04869958b3b72b019ff2634bc1f07ddf420f3de79d0"
+    },
+    {
+      "file": "assets/horse-DqkFvbs1.gif",
+      "sha256": "ee5802a3d3339e3f5ce8b4774ed066143878b0646dcf5d9fde776f33c900ed65"
+    },
+    {
+      "file": "assets/index-CIlLyQ-n.css",
+      "sha256": "75b62ef0f351ed2d7e16de4cd98c6fd89049b82dd525456aba9a7fc202c649f2"
+    },
+    {
+      "file": "assets/index-eLFMWnBA.js",
+      "sha256": "017dd0f75e454304a84452d7172f113046c0e8d422e79620e3572f5e5c5c3b2b"
+    },
+    {
+      "file": "assets/layout-worker-Blqakeff.js",
+      "sha256": "dec76c7ca86881bd19747e70a7b0b25a48f7d33dee814ac3974b9b97e420a161"
+    },
+    {
+      "file": "index.html",
+      "sha256": "cbef7dd4966e3f9c5b20e57bf81b5c4024599c88cd85d44b5c6485b3e9040c6d"
+    }
+  ],
+  "files": [
+    {
+      "file": "00-contact-sheet.jpg",
+      "bytes": 672084,
+      "sha256": "731f87d2c0bfa3131afc0ac70ea3af621ba4998a01af23e283578de1aded07f9",
+      "source": "Prepared for this portfolio collection",
+      "pixels": [
+        1920,
+        2400
+      ]
+    },
+    {
+      "file": "00-overview.html",
+      "bytes": 7030,
+      "sha256": "74f34ed246fdc5b8ada7011e15635db77dabcaf6342d1105cd5e0299ad650908",
+      "source": "Prepared for this portfolio collection"
+    },
+    {
+      "file": "README.md",
+      "bytes": 3790,
+      "sha256": "6a88d4b016f3393d40b3d53a9cfb0204cff43c881725d2e1ec8debcc7c5f4d80",
+      "source": "Prepared for this portfolio collection"
+    },
+    {
+      "file": "details/01-history-rail.png",
+      "bytes": 342953,
+      "sha256": "2e3b41e4a922167bbced871e82e09c3a2c846f983cebdb19b8f1341a85fc00a7",
+      "source": "Original website saved build / Chromium capture",
+      "data_mode": "sample reconstruction",
+      "pixels": [
+        560,
+        2160
+      ]
+    },
+    {
+      "file": "details/02-card-field-wide.png",
+      "bytes": 352339,
+      "sha256": "8fbbce2a6aedad5e8952e2b036084da7fff016d1704781097ccd4f6f8dcb5ea4",
+      "source": "Original website saved build / Chromium capture",
+      "data_mode": "sample reconstruction",
+      "pixels": [
+        2960,
+        1260
+      ]
+    },
+    {
+      "file": "notes/captions.csv",
+      "bytes": 3566,
+      "sha256": "ed426bb685c6ad5ecf28731682a61b13a83b675e9bded1bcaa2720ab0e3fddb7",
+      "source": "Prepared for this portfolio collection"
+    },
+    {
+      "file": "notes/captions.md",
+      "bytes": 2378,
+      "sha256": "0fe200e6e967fff1ad0f0361a6bd8ba6da594f8d6e63af9f7265d1e09a5112e4",
+      "source": "Prepared for this portfolio collection"
+    },
+    {
+      "file": "notes/portfolio-copy.ko.md",
+      "bytes": 3294,
+      "sha256": "bad28a917289fb420170c6efa6f1d8f2696fdff85e0d3d4466ac023c79f4546d",
+      "source": "Prepared for this portfolio collection"
+    },
+    {
+      "file": "process/01-network-study.png",
+      "bytes": 107840,
+      "sha256": "82b5f07c672d23211d2c10ce8df69b5bf9e1c7813c7d3144c0101c4c64bff983",
+      "source": "/Users/eojun/Downloads/Screenshot 2026-11-06 at 16.34.39.png",
+      "copy_verified": true,
+      "pixels": [
+        1184,
+        662
+      ]
+    },
+    {
+      "file": "process/02-card-stack-study.png",
+      "bytes": 287228,
+      "sha256": "df103053984c6a4da79bc867fdaa899ce72256ecb665fc2f06d958d6c87678a4",
+      "source": "/Users/eojun/Downloads/Screenshot 2026-11-06 at 19.18.43.png",
+      "copy_verified": true,
+      "pixels": [
+        2534,
+        1494
+      ]
+    },
+    {
+      "file": "reference/API_SPEC.original.md",
+      "bytes": 13585,
+      "sha256": "4a846cf99f1955cb78365d6c208b35d24c9aa52e3a98df5f0734fb92f348219e",
+      "source": "/Users/eojun/Downloads/API_SPEC.md",
+      "copy_verified": true
+    },
+    {
+      "file": "reference/capture-report.json",
+      "bytes": 1503,
+      "sha256": "1d3608e050607d194a11b281dd8a41bb3bd89e6b72e3df0a895800181eff8521",
+      "source": "Prepared for this portfolio collection"
+    },
+    {
+      "file": "reference/deconstruct-api-guide.md",
+      "bytes": 7317,
+      "sha256": "4d20ece381ac7c553b6ecd7476bf89b141ff02e57b5aa0d923bc2768c663e63b",
+      "source": "/Users/eojun/Desktop/art-hackathon/apps/deconstruct/FRONTEND.md",
+      "copy_verified": true
+    },
+    {
+      "file": "reference/deconstruct.capture-fixture.json",
+      "bytes": 27202,
+      "sha256": "31dcbf00ff9f241f5a022f563745d8510b915053cedff58aa3b31973e087a763",
+      "source": "Prepared for this portfolio collection"
+    },
+    {
+      "file": "reference/favicon-31.webp",
+      "bytes": 3704,
+      "sha256": "9f19b02b822fdf768f3ab35bdfa4721fea6af68f9872e354e938f407b409a127",
+      "source": "/Users/eojun/Desktop/art-hackathon/apps/web/src/assets/31.webp",
+      "copy_verified": true,
+      "pixels": [
+        16,
+        16
+      ]
+    },
+    {
+      "file": "reference/original-website-README.md",
+      "bytes": 7781,
+      "sha256": "d776fae084481e572d8484f7e47cb861c6f37e4d95383bfafb61a13b183d7b1c",
+      "source": "/Users/eojun/Desktop/art-hackathon/README.md",
+      "copy_verified": true
+    },
+    {
+      "file": "reference/presentations/04-team2-kickoff-slides.pdf",
+      "bytes": 1838951,
+      "sha256": "0754808988fe21452fb5887949007e11e5b3ced434648357172f25b30577de70",
+      "source": "/Users/eojun/Downloads/04-team2-kickoff-slides.pdf",
+      "copy_verified": true
+    },
+    {
+      "file": "reference/presentations/05-team2-tuesday-meeting-slides.pdf",
+      "bytes": 3521501,
+      "sha256": "988a26c7f8b52b7c4b4c99de28ea9725c631d7b3249f2017d7666169078f1925",
+      "source": "/Users/eojun/Downloads/05-team2-tuesday-meeting-slides.pdf",
+      "copy_verified": true
+    },
+    {
+      "file": "reference/sample-data.original.json",
+      "bytes": 13121,
+      "sha256": "aa0c733c50c7377ca965fff9dd97a60299e753235c6ee3f7a86c9b994b1d4960",
+      "source": "/Users/eojun/Downloads/sample-data.json",
+      "copy_verified": true
+    },
+    {
+      "file": "reference/search.capture-fixture.json",
+      "bytes": 10128,
+      "sha256": "dd336877961bcb10875dd38ca9735cfa09f73cd9e20cd5639ea1619e1208fac8",
+      "source": "Prepared for this portfolio collection"
+    },
+    {
+      "file": "screenshots/01-search-entry.png",
+      "bytes": 34666,
+      "sha256": "719bd3d60751fbf566233a2f8b64c5550bc45ca5f2896d02687083e6f4b86b55",
+      "source": "Original website saved build / Chromium capture",
+      "data_mode": "sample reconstruction",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "screenshots/02-card-stack-overview.png",
+      "bytes": 779337,
+      "sha256": "e31a34bafaad6bd491f038666089d49cb92e7f2c58589994bf81c9038bda7378",
+      "source": "Original website saved build / Chromium capture",
+      "data_mode": "sample reconstruction",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "screenshots/03-card-stack-close.png",
+      "bytes": 833490,
+      "sha256": "417d8f604a5c69fea91bb6fa90a6a4adc15a56ea8ca21267c32f32205460dac4",
+      "source": "Original website saved build / Chromium capture",
+      "data_mode": "sample reconstruction",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "screenshots/04-page-preview.png",
+      "bytes": 490376,
+      "sha256": "06a7b0f8e9b700e68c9f23df42d0233da154d44448270bcb7634612b62f5f883",
+      "source": "Original website saved build / Chromium capture",
+      "data_mode": "sample reconstruction",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "screenshots/05-reading-2d.png",
+      "bytes": 972403,
+      "sha256": "fa16b5dde515b7fe85e8428ccbd9fd9b69a83cf9969af23f2d0d146457b75594",
+      "source": "Original website saved build / Chromium capture",
+      "data_mode": "sample reconstruction",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "screenshots/06-reading-3d.png",
+      "bytes": 1099059,
+      "sha256": "62b5140d785d1fd01b3a1eca47e5093b74f1f24909bac4b3f04435eed175e3f4",
+      "source": "Original website saved build / Chromium capture",
+      "data_mode": "sample reconstruction",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "screenshots/07-similarity-3d.png",
+      "bytes": 1100848,
+      "sha256": "f89b7fdb986e3117ebd48341a652683a544320b92887761e409336c2eca93d75",
+      "source": "Original website saved build / Chromium capture",
+      "data_mode": "sample reconstruction",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "screenshots/08-similarity-2d.png",
+      "bytes": 972341,
+      "sha256": "0a5cdb69d1950f252d325f65d283fdf2dd7999175396a7420006222f8bb47d3d",
+      "source": "Original website saved build / Chromium capture",
+      "data_mode": "sample reconstruction",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "screenshots/09-query-2d.png",
+      "bytes": 764310,
+      "sha256": "26aed7369a3b24fb2c884ad61802150c6534e860d64fa50b1d8ac3794447922c",
+      "source": "Original website saved build / Chromium capture",
+      "data_mode": "sample reconstruction",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "screenshots/10-query-3d.png",
+      "bytes": 733725,
+      "sha256": "8d774d793d073ab3aa47937a1ef5e34e260af57cc00c7400b791bb4dbab50a2f",
+      "source": "Original website saved build / Chromium capture",
+      "data_mode": "sample reconstruction",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "screenshots/11-fragment-focus.png",
+      "bytes": 438917,
+      "sha256": "dd4b5258685bbdc36decef0612632cc38d1bd8a54a3abf1e48fff958c531a6f6",
+      "source": "Original website saved build / Chromium capture",
+      "data_mode": "sample reconstruction",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "screenshots/12-search-history.png",
+      "bytes": 787580,
+      "sha256": "494e136be4559ff8bf35dba314fd4d2cc7147322be1666ab7518191836f51709",
+      "source": "Original website saved build / Chromium capture",
+      "data_mode": "sample reconstruction",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "screenshots/13-search-continuation.png",
+      "bytes": 774558,
+      "sha256": "c64e3826e611b79c668dcd51addde12757ce2d4bea3530ef359684039dab1c68",
+      "source": "Original website saved build / Chromium capture",
+      "data_mode": "sample reconstruction",
+      "pixels": [
+        3840,
+        2160
+      ]
+    }
+  ]
+}

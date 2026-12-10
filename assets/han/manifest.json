@@ -1,0 +1,210 @@
+{
+  "date": "2026-11-16",
+  "count": 34,
+  "files": [
+    {
+      "source": "/Users/eojun/Desktop/han_feed_recording/han_feed_clean_1080x1350.mp4",
+      "destination": "assets/han/plugin/han_feed_clean_1080x1350.mp4",
+      "bytes": 1603195,
+      "sha256": "82738908ff8a57d2a64caf53acb06d830b2e5d7b9be44248735c11c844bb42b5"
+    },
+    {
+      "source": "/Users/eojun/Desktop/han_feed_recording/han_feed_1080x1350.mp4",
+      "destination": "assets/han/plugin/han_feed_1080x1350.mp4",
+      "bytes": 1842398,
+      "sha256": "0b91e8a17a25f91c4a2bd2bf22f1cac43885b28f6140de51860d57dbb0d44e6c"
+    },
+    {
+      "source": "/Users/eojun/Desktop/han_feed_recording/han_feed_closeup_1080x1350.mp4",
+      "destination": "assets/han/plugin/han_feed_closeup_1080x1350.mp4",
+      "bytes": 1467961,
+      "sha256": "e731cbf36c27b60ed0d94d56b4bde75f82c0e344ed13a811b2fe8af6351fdc79"
+    },
+    {
+      "source": "/Users/eojun/Desktop/hangul_zine_assets:spread_pdf/hangul_zine_landscape_0.7s_1920x1080.mp4",
+      "destination": "assets/han/zine/hangul_zine_landscape_0.7s_1920x1080.mp4",
+      "bytes": 1593243,
+      "sha256": "449f26f301c384e41951cf10181ab239a96166ff5cf0b57d47b1df7ba5c50361"
+    },
+    {
+      "source": "/Users/eojun/Desktop/hangul_zine_assets:spread_pdf/hangul_zine_spreads_0.7s.mp4",
+      "destination": "assets/han/zine/hangul_zine_spreads_0.7s.mp4",
+      "bytes": 1066191,
+      "sha256": "bf27e49456d9023e59c62c175046d8ff913f9375e49f95410f25ce4429f71f79"
+    },
+    {
+      "source": "/Users/eojun/Desktop/hangul_zine_assets:spread_pdf/reading_spreads.pdf",
+      "destination": "assets/han/zine/reading_spreads.pdf",
+      "bytes": 50473757,
+      "sha256": "38ee6f55f3a0d1b4c613e2f26669251ef6e06b01b6657b0c2908c8c4332332ac"
+    },
+    {
+      "source": "/Users/eojun/Desktop/hangul_zine_assets:spread_pdf/hangul_zine_spreads_2s.mp4",
+      "destination": "assets/han/zine/hangul_zine_spreads_2s.mp4",
+      "bytes": 1148407,
+      "sha256": "4b241642315907381fcc7a177ee56ae1265d63cf4848ecc388a48f995b6d74f7"
+    },
+    {
+      "source": "/Users/eojun/Desktop/hangul_zine_assets:spread_pdf/overview_landscape_1920x1080.jpg",
+      "destination": "assets/han/zine/overview_landscape_1920x1080.jpg",
+      "bytes": 419460,
+      "sha256": "41459f1bdc2ae97f0c80410067834641bec45bcc250b7db97f163b689ff77112"
+    },
+    {
+      "source": "/Users/eojun/Desktop/hangul_zine_assets:spread_pdf/preview_contact_sheet.jpg",
+      "destination": "assets/han/zine/preview_contact_sheet.jpg",
+      "bytes": 73647,
+      "sha256": "53ea0f5a9f51ba9a53ffcc15075e41eb6b8a91bc8965b87faf39177913b7c400"
+    },
+    {
+      "source": "/Users/eojun/Desktop/hangul_zine_social_1s/grid_2columns_square_1x1_1080x1080.jpg",
+      "destination": "assets/han/social/grid_2columns_square_1x1_1080x1080.jpg",
+      "bytes": 156914,
+      "sha256": "778e1eee125cd9d21809378a952df6b7a558d86a57ea318aeba13a18b9fcc08e"
+    },
+    {
+      "source": "/Users/eojun/Desktop/hangul_zine_social_1s/cover_focus_portrait_4x5_1080x1350.jpg",
+      "destination": "assets/han/social/cover_focus_portrait_4x5_1080x1350.jpg",
+      "bytes": 252906,
+      "sha256": "78c0aa455f4a9192ab3878e37f2ee7595e4889b0d1e381b51b5d4b18adeff46f"
+    },
+    {
+      "source": "/Users/eojun/Desktop/hangul_zine_social_1s/video_1s_portrait_3x4_1080x1440.mp4",
+      "destination": "assets/han/social/video_1s_portrait_3x4_1080x1440.mp4",
+      "bytes": 1113523,
+      "sha256": "dcffb8e4589c668a0300f7812939f87249dfc6d2a3d86613634d43794762d3b0"
+    },
+    {
+      "source": "/Users/eojun/Desktop/hangul_zine_social_1s/all_layouts_preview.jpg",
+      "destination": "assets/han/social/all_layouts_preview.jpg",
+      "bytes": 105340,
+      "sha256": "f2ae31b8fe7f3baca2d0048f0e44ff42ce893564d3d741fd37d7a4ee91f299b5"
+    },
+    {
+      "source": "/Users/eojun/Desktop/hangul_zine_social_1s/grid_2columns_portrait_3x4_1080x1440.jpg",
+      "destination": "assets/han/social/grid_2columns_portrait_3x4_1080x1440.jpg",
+      "bytes": 288848,
+      "sha256": "b5f09bf572c8c83816f0bf94ddec10f1d23c82c72b78ed574c25313786e8c947"
+    },
+    {
+      "source": "/Users/eojun/Desktop/hangul_zine_social_1s/grid_3x3_portrait_4x5_1080x1350.jpg",
+      "destination": "assets/han/social/grid_3x3_portrait_4x5_1080x1350.jpg",
+      "bytes": 229328,
+      "sha256": "57af0a0f4e54181b4bbc2f1ba8fd566997c1774fa995515a48b6358f0461348b"
+    },
+    {
+      "source": "/Users/eojun/Desktop/hangul_zine_social_1s/video_1s_portrait_4x5_1080x1350.mp4",
+      "destination": "assets/han/social/video_1s_portrait_4x5_1080x1350.mp4",
+      "bytes": 1111220,
+      "sha256": "36b719f0ff8f333ebcefede09c9af409c4f31cd2e21c5f5745b338104a45d79a"
+    },
+    {
+      "source": "/Users/eojun/Desktop/hangul_zine_social_1s/cover_focus_square_1x1_1080x1080.jpg",
+      "destination": "assets/han/social/cover_focus_square_1x1_1080x1080.jpg",
+      "bytes": 157228,
+      "sha256": "c91d22ab72efc34f1369fe113820dea47be14bf65e46daf0087704d96dcb734b"
+    },
+    {
+      "source": "/Users/eojun/Desktop/hangul_zine_social_1s/grid_3x3_square_1x1_1080x1080.jpg",
+      "destination": "assets/han/social/grid_3x3_square_1x1_1080x1080.jpg",
+      "bytes": 225923,
+      "sha256": "543c995560a45f2f49d49919449cf9e6086fa9ddff531c34d28f5ccfce000ca0"
+    },
+    {
+      "source": "/Users/eojun/Desktop/hangul_zine_social_1s/cover_focus_portrait_3x4_1080x1440.jpg",
+      "destination": "assets/han/social/cover_focus_portrait_3x4_1080x1440.jpg",
+      "bytes": 288812,
+      "sha256": "39e2f9377d75907ab1bb5db50148a342621c76d823a664337d4479a64fadc415"
+    },
+    {
+      "source": "/Users/eojun/Desktop/hangul_zine_social_1s/grid_3x3_portrait_3x4_1080x1440.jpg",
+      "destination": "assets/han/social/grid_3x3_portrait_3x4_1080x1440.jpg",
+      "bytes": 235853,
+      "sha256": "d19382823b19773eda7a95ad1029c9e9adf95dc1598a581db7f2bc8b7894cc7f"
+    },
+    {
+      "source": "/Users/eojun/Desktop/hangul_zine_social_1s/grid_2columns_portrait_4x5_1080x1350.jpg",
+      "destination": "assets/han/social/grid_2columns_portrait_4x5_1080x1350.jpg",
+      "bytes": 243888,
+      "sha256": "6844546db82c20426239a9ac966c0bdfc51614dbf9b87290cf0f7a4541e4b928"
+    },
+    {
+      "source": "/Users/eojun/Desktop/hangul_zine_social_1s/video_1s_square_1x1_1080x1080.mp4",
+      "destination": "assets/han/social/video_1s_square_1x1_1080x1080.mp4",
+      "bytes": 1106799,
+      "sha256": "34213d427578f3ce3b1b636d1bb554c305e0853800386a48a6af7ef43b6b0629"
+    },
+    {
+      "source": "/tmp/hangul_video_frames/spread-1.png",
+      "destination": "assets/han/spreads/spread-01.png",
+      "bytes": 988778,
+      "sha256": "eac88845d1e6c47a7572ae07ef29f2073425048d916efe0c214c6b072f71221c"
+    },
+    {
+      "source": "/tmp/hangul_video_frames/spread-2.png",
+      "destination": "assets/han/spreads/spread-02.png",
+      "bytes": 241908,
+      "sha256": "a9d9083662bab9bd8456c197ca2965a1bb10db890c9fa3d19c818af0c5f9e56e"
+    },
+    {
+      "source": "/tmp/hangul_video_frames/spread-3.png",
+      "destination": "assets/han/spreads/spread-03.png",
+      "bytes": 188903,
+      "sha256": "c12db5b65547c7fdc2d2e97e7f8f3c4e4797d9915cb8c2596d3c8230fc6f7a07"
+    },
+    {
+      "source": "/tmp/hangul_video_frames/spread-4.png",
+      "destination": "assets/han/spreads/spread-04.png",
+      "bytes": 604804,
+      "sha256": "63cad7e4c1bcc776d67a894b160140f2945f391dc53852af202bdbe7ac57d575"
+    },
+    {
+      "source": "/tmp/hangul_video_frames/spread-5.png",
+      "destination": "assets/han/spreads/spread-05.png",
+      "bytes": 235585,
+      "sha256": "c8c279bb0b53a951ed98bb6a99376dc6d9f5c14e33da5d1ccdccac1bd5d2d408"
+    },
+    {
+      "source": "/tmp/hangul_video_frames/spread-6.png",
+      "destination": "assets/han/spreads/spread-06.png",
+      "bytes": 874857,
+      "sha256": "24c32307e60f50a930d51f1de4b3e4a69d122a1c8ead086088b548073017ddb5"
+    },
+    {
+      "source": "/tmp/hangul_video_frames/spread-7.png",
+      "destination": "assets/han/spreads/spread-07.png",
+      "bytes": 117439,
+      "sha256": "81cb344ee8a3ea1ed7af9f214c8b3ffc7a33d446effb83745aa5060b7839b2ea"
+    },
+    {
+      "source": "/tmp/hangul_video_frames/spread-8.png",
+      "destination": "assets/han/spreads/spread-08.png",
+      "bytes": 180956,
+      "sha256": "e354c09efad7a64fe728a515e1e75e5da95054bec48442733f0a1a0a6fa2f9d1"
+    },
+    {
+      "source": "/tmp/hangul_video_frames/spread-9.png",
+      "destination": "assets/han/spreads/spread-09.png",
+      "bytes": 983843,
+      "sha256": "bacafc25ef0c139eea4eeb566517256d0ec06c3bdf49f9ecaa087de709457c9b"
+    },
+    {
+      "source": "/Users/eojun/Desktop/hangul_zine_assets:spread_pdf/hangul_zine_landscape_0.4s_1920x1080.mp4",
+      "destination": "assets/han/zine/hangul_zine_landscape_0.4s_1920x1080.mp4",
+      "bytes": 1470084,
+      "sha256": "04a7c5e0f94eab4468ba860b96b27c7db60f2eae50d7ba1a89117e2d02c1de5c"
+    },
+    {
+      "source": "/Users/eojun/Desktop/han_feed_recording/han_feed_clean_1.5x_1080x1350.mp4",
+      "destination": "assets/han/plugin/han_feed_clean_1.5x_1080x1350.mp4",
+      "bytes": 1206077,
+      "sha256": "fc9a45391cc82c6231e77af1b7d43fe2cb22aa036da535a75ef001afe2be85dd"
+    },
+    {
+      "source": "/Users/eojun/Desktop/hangul_zine_assets:spread_pdf/hangul_zine_landscape_0.2s_1920x1080.mp4",
+      "destination": "assets/han/zine/hangul_zine_landscape_0.2s_1920x1080.mp4",
+      "bytes": 1329909,
+      "sha256": "a919d79ac65879fb27604eb4680439002b492ab6a893d5853132c6d3c7fbd62c"
+    }
+  ]
+}

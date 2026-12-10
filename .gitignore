@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+instance/
+.env
+.env.*
+!.env.example
+
+# Local backups and working exports
+/private-backups/
+/output/
+# Collected third-party source content; review before public distribution
+/assets/iyohouse-2026-12-10/

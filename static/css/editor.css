@@ -1,0 +1,12 @@
+/* 기본 폼은 브라우저 기본 스타일을 사용하고 프로젝트 폰트만 연결합니다. */
+@font-face {
+  font-family: "WTP GulimChe";
+  src: url("../fonts/gulim/gulimche-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+body, input, textarea, select, button {
+  font-family: "WTP GulimChe", "GulimChe", sans-serif;
+}

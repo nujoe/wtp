@@ -1,0 +1,62 @@
+{
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "dpr": 2,
+  "errors": [],
+  "shots": [
+    {
+      "name": "01-search-entry",
+      "caption": "검색어 입력 화면"
+    },
+    {
+      "name": "02-card-stack-overview",
+      "caption": "Aligned 줄기와 Skewed 가지의 전체 카드 스택"
+    },
+    {
+      "name": "03-card-stack-close",
+      "caption": "카드와 바닥 연결의 근접 화면"
+    },
+    {
+      "name": "04-page-preview",
+      "caption": "선택 카드의 문서 프리뷰 — 프로젝트 README 예시 문서"
+    },
+    {
+      "name": "05-reading-2d",
+      "caption": "읽는 순서 — 평면 분해"
+    },
+    {
+      "name": "06-reading-3d",
+      "caption": "읽는 순서 — 입체 나선"
+    },
+    {
+      "name": "07-similarity-3d",
+      "caption": "상호 유사도 — 입체 구름"
+    },
+    {
+      "name": "08-similarity-2d",
+      "caption": "상호 유사도 — 평면 배치"
+    },
+    {
+      "name": "09-query-2d",
+      "caption": "검색어 유사도 — 평면 궤도"
+    },
+    {
+      "name": "10-query-3d",
+      "caption": "검색어 유사도 — 입체 구체"
+    },
+    {
+      "name": "11-fragment-focus",
+      "caption": "조각 선택과 다시 검색"
+    },
+    {
+      "name": "12-search-history",
+      "caption": "첫 검색과 이어진 검색의 경로 기록"
+    },
+    {
+      "name": "13-search-continuation",
+      "caption": "선택한 카드에서 이어진 두 번째 검색 스택"
+    }
+  ]
+}
